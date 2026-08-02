@@ -1,10 +1,29 @@
-\# Guarder韆 Esperanza
+# Guarder铆a Esperanza
 
+## Descripci贸n
+Aplicaci贸n web desarrollada para apoyar a la Guarder铆a Esperanza mediante una plataforma que facilite la administraci贸n y organizaci贸n de sus recursos educativos.
 
+## Funcionalidades planeadas
+- Inicio de sesi贸n de usuarios.
+- Registro de recursos educativos.
+- Consulta de recursos.
+- Organizaci贸n de la informaci贸n.
 
-Entidad sin fines de lucro dedicada al cuidado y apoyo educativo de ni駉s en situaci髇 vulnerable.
+## Tecnolog铆as
+- HTML5
+- CSS3
+- PHP
+- Git
+- GitHub
 
+## C贸mo clonar y ejecutar
 
+1. Clonar el repositorio.
+2. Abrir el proyecto en Visual Studio Code.
+3. Colocar la carpeta dentro de la carpeta `htdocs` de XAMPP.
+4. Iniciar Apache desde XAMPP.
+5. Abrir el navegador e ingresar a `http://localhost/nombre-del-proyecto`.
 
-Autor: M韆 Mu駉z
+## Autor
 
+Nissi Mu帽oz
